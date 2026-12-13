@@ -1,0 +1,37 @@
+{
+  "appId": "com.tartila.app",
+  "productName": "TARTILA",
+  "copyright": "Copyright © 2026 Muhammad Safe'i, S.Pd.",
+  "extraMetadata": {
+    "main": "desktop/main.js",
+    "author": "Muhammad Safe'i, S.Pd.",
+    "description": "TARTILA - Aplikasi Edukasi Game Al-Qur'an Offline & Online"
+  },
+  "directories": {
+    "output": "release-win"
+  },
+  "files": [
+    "desktop/**/*",
+    "dist/**/*",
+    "assets/icon.png",
+    "package.json"
+  ],
+  "win": {
+    "target": [
+      {
+        "target": "portable",
+        "arch": ["x64"]
+      },
+      {
+        "target": "nsis",
+        "arch": ["x64"]
+      }
+    ],
+    "icon": "assets/icon.png"
+  },
+  "nsis": {
+    "oneClick": false,
+    "allowToChangeInstallationDirectory": true,
+    "shortcutName": "TARTILA"
+  }
+}
